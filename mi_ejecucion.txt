@@ -1,0 +1,7 @@
+Scriptelegido: 02-blast.sbatch
+JobID: 1
+Estado de ejecucion:COMPLETED
+Resultado: resultados/hits-1.tsv
+Número de alineamientos: 2
+consulta_docente	referencia_objetivo	100.000	180	1.24e-93	325
+consulta_docente	referencia_objetivo	100.000	12	0.020	22.9
