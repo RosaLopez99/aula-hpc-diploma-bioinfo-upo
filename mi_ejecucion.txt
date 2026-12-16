@@ -1,0 +1,8 @@
+Script ejecutado: 02-blast.sbatch
+Comando de envío: sbatch --parsable 02-blast.sbatch
+JobID: 4
+--- Estado del trabajo (squeue -u $USER) ---
+Estado: completado (JobID4)
+--- Salida del trabajo (blast-4.out) ---
+Resultado: resultados/hits-4.tsv
+Número de alineamientos: 2
