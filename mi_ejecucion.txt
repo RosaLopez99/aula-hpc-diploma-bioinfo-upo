@@ -1,11 +1,10 @@
+Script ejecutado: 02-blast.sbatch
 Comando de envío: sbatch --parsable 02-blast.sbatch
 JobID: 4
-
---- Estado del trabajo (squeue -u $USER) ---
+Estado del trabajo (squeue -u $USER) 
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
 (vacío: el trabajo ya había terminado)
-
---- Estado del trabajo (scontrol show job 4) ---
+Estado del trabajo (scontrol show job 4) 
 JobId=4 JobName=blast
    UserId=hpc(1002) GroupId=hpc(1002) MCS_label=N/A
    Priority=1 Nice=0 Account=(null) QOS=(null)
@@ -34,7 +33,6 @@ JobId=4 JobName=blast
    StdIn=/dev/null
    StdOut=/home/hpc/practica/blast-4.out
    TresPerTask=cpu=1
-
---- Salida del trabajo (blast-4.out) ---
+Salida del trabajo (blast-4.out) 
 Resultado: resultados/hits-4.tsv
 Número de alineamientos: 2
